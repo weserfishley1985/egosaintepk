@@ -66,6 +66,10 @@
     #venue-card button { position:absolute; right:6px; top:6px; width:44px; height:44px; font-size:26px; background:none; border:none; }
     #venue-card a { display:inline-block; margin-top:22px; padding:13px 20px; color:#111; background:white; border-radius:30px; }
   </style>
+  <style>
+    #venue-tip { margin: 0 0 12px; color: #e5e5e5; font-size: 0.9rem; line-height: 1.5; text-wrap: balance; }
+    #shows .show-schedule > ul { margin: 0; padding: 0; list-style: none; }
+  </style>
 </head>
 <body>
 <header>
@@ -216,7 +220,9 @@
     <img src="images/corner-pocket-nye-2026.jpg" width="2400" height="3600" alt="Egosaint at Corner Pocket Bar &amp; Grill, December 31, 2026. Party at 7 pm, music 10 pm to 1 am. $10 at the door. Midnight champagne toast, drink specials and free parking. 2653 Commercial St SE, Salem, OR 97302. Open full-size flyer.">
   </a>
   <h2 id="shows-title" data-reveal="left"><span>2027</span> <span>Upcoming</span> <span>Shows</span></h2>
-  <ul class="show-schedule motion-panel" role="list">
+  <div class="show-schedule motion-panel">
+    <p id="venue-tip">Click or tap the venue logo for directions.</p>
+    <ul role="list" aria-describedby="venue-tip">
     <li class="show-with-logo corner-pocket" data-reveal><strong><time datetime="2026-12-31">December 31st, 2026</time></strong> <span>New Year’s Eve Show<br>@ Corner Pocket Bar&nbsp;&amp;&nbsp;Grill</span> <a class="venue-logo" href="https://www.google.com/maps/dir/?api=1&amp;destination=2653%20Commercial%20St%20SE%2C%20Salem%2C%20OR%2097302" data-name="Corner Pocket Bar &amp; Grill" data-address="2653 Commercial St SE, Salem, OR 97302" aria-haspopup="dialog" aria-label="Show address for Corner Pocket Bar &amp; Grill" title="Show venue address"><img src="images/corner-pocket-venue.png" width="1983" height="793" alt="" loading="lazy"></a></li>
     <li class="show-with-logo" data-reveal><strong>January 23rd</strong> <span>@ The Mac Club</span> <a class="venue-logo" href="https://www.google.com/maps/dir/?api=1&amp;destination=2223%20NE%20McDaniel%20Ln%2C%20McMinnville%2C%20OR%2097128" data-name="The Mac Club" data-address="2223 NE McDaniel Ln, McMinnville, OR 97128" aria-haspopup="dialog" aria-label="Show address for The Mac Club" title="Show venue address"><img src="images/mac-club-venue.png" width="168" height="154" alt="" loading="lazy"></a></li>
     <li class="show-with-logo" data-reveal><strong>February 27th</strong> <span>@ Old World Deli</span> <a class="venue-logo" href="https://www.google.com/maps/dir/?api=1&amp;destination=341%20SW%202nd%20St%2C%20Corvallis%2C%20OR%2097333" data-name="Old World Deli" data-address="341 SW 2nd St, Corvallis, OR 97333" aria-haspopup="dialog" aria-label="Show address for Old World Deli" title="Show venue address"><img src="images/old-world-deli-venue.png" width="310" height="220" alt="" loading="lazy"></a></li>
@@ -225,7 +231,8 @@
     <li class="show-with-logo" data-reveal><strong>May 8th</strong> <span>@ The Mac Club</span> <a class="venue-logo" href="https://www.google.com/maps/dir/?api=1&amp;destination=2223%20NE%20McDaniel%20Ln%2C%20McMinnville%2C%20OR%2097128" data-name="The Mac Club" data-address="2223 NE McDaniel Ln, McMinnville, OR 97128" aria-haspopup="dialog" aria-label="Show address for The Mac Club" title="Show venue address"><img src="images/mac-club-venue.png" width="168" height="154" alt="" loading="lazy"></a></li>
     <li class="show-with-logo" data-reveal><strong>June 12th</strong> <span>@ The Yard Food Park</span> <a class="venue-logo" href="https://www.google.com/maps/dir/?api=1&amp;destination=4106%20State%20St%2C%20Salem%2C%20OR%2097301" data-name="The Yard Food Park" data-address="4106 State St, Salem, OR 97301" aria-haspopup="dialog" aria-label="Show address for The Yard Food Park" title="Show venue address"><img src="images/yard-food-park-venue.png" width="168" height="142" alt="" loading="lazy"></a></li>
     <li data-reveal><strong>August TBD</strong> <span>@ Capital City Car Cruise In</span></li>
-  </ul>
+    </ul>
+  </div>
 </section>
 <section id="work" class="band-section fixed-photo-section" aria-labelledby="band-bio-title">
   <picture class="band-portrait">
