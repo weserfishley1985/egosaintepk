@@ -51,6 +51,21 @@
       }
     }
   </style>
+  <style>
+    #shows { padding-top:clamp(32px,5vw,72px); }
+    .nye-flyer { grid-column:1/-1; justify-self:center; width:min(100%,460px); cursor:zoom-in; }
+    .nye-flyer img { display:block; width:100%; height:auto; box-shadow:0 14px 40px #0008; }
+    .venue-logo { display:grid; place-items:center; min-height:44px; }
+    .venue-logo img { display:block; width:100%; height:auto; }
+    .venue-logo:hover img { filter:brightness(1.25); }
+    .venue-logo:focus-visible { outline:2px solid white; outline-offset:3px; }
+    #venue-card { color:white; background:#151619; border:1px solid #ffffff40; border-radius:16px; padding:28px; width:min(90vw,410px); }
+    #venue-card::backdrop { background:#000b; }
+    #venue-card h2 { font-size:26px; margin:0 30px 16px 0; line-height:1.2; }
+    #venue-card address { font-style:normal; line-height:1.6; white-space:pre-line; }
+    #venue-card button { position:absolute; right:6px; top:6px; width:44px; height:44px; font-size:26px; background:none; border:none; }
+    #venue-card a { display:inline-block; margin-top:22px; padding:13px 20px; color:#111; background:white; border-radius:30px; }
+  </style>
 </head>
 <body>
 <header>
@@ -197,15 +212,18 @@
   <button type="button" class="hero-audio" hidden>Unmute</button>
 </section>
 <section id="shows" class="intro" aria-labelledby="shows-title">
+  <a class="nye-flyer" href="images/corner-pocket-nye-2026.jpg" target="_blank" rel="noopener" title="Open full-size flyer">
+    <img src="images/corner-pocket-nye-2026.jpg" width="2400" height="3600" alt="Egosaint at Corner Pocket Bar &amp; Grill, December 31, 2026. Party at 7 pm, music 10 pm to 1 am. $10 at the door. Midnight champagne toast, drink specials and free parking. 2653 Commercial St SE, Salem, OR 97302. Open full-size flyer.">
+  </a>
   <h2 id="shows-title" data-reveal="left"><span>2027</span> <span>Upcoming</span> <span>Shows</span></h2>
   <ul class="show-schedule motion-panel" role="list">
-    <li class="show-with-logo corner-pocket" data-reveal><strong><time datetime="2026-12-31">December 31st, 2026</time></strong> <span>New Year’s Eve Show<br>@ Corner Pocket Bar&nbsp;&amp;&nbsp;Grill</span> <img class="venue-logo" src="images/corner-pocket-venue.png" width="1983" height="793" alt="" loading="lazy"></li>
-    <li class="show-with-logo" data-reveal><strong>January 23rd</strong> <span>@ The Mac Club</span> <img class="venue-logo" src="images/mac-club-venue.png" width="168" height="154" alt="" loading="lazy"></li>
-    <li class="show-with-logo" data-reveal><strong>February 27th</strong> <span>@ Old World Deli</span> <img class="venue-logo" src="images/old-world-deli-venue.png" width="310" height="220" alt="" loading="lazy"></li>
-    <li class="show-with-logo" data-reveal><strong>March 13th</strong> <span>@ The Triangle</span> <img class="venue-logo" src="images/triangle-venue.png" width="170" height="180" alt="" loading="lazy"></li>
-    <li class="show-with-logo" data-reveal><strong>April 2nd</strong> <span>@ The Pink Elephant</span> <img class="venue-logo" src="images/pink-elephant-venue.png" width="168" height="163" alt="" loading="lazy"></li>
-    <li class="show-with-logo" data-reveal><strong>May 8th</strong> <span>@ The Mac Club</span> <img class="venue-logo" src="images/mac-club-venue.png" width="168" height="154" alt="" loading="lazy"></li>
-    <li class="show-with-logo" data-reveal><strong>June 12th</strong> <span>@ The Yard Food Park</span> <img class="venue-logo" src="images/yard-food-park-venue.png" width="168" height="142" alt="" loading="lazy"></li>
+    <li class="show-with-logo corner-pocket" data-reveal><strong><time datetime="2026-12-31">December 31st, 2026</time></strong> <span>New Year’s Eve Show<br>@ Corner Pocket Bar&nbsp;&amp;&nbsp;Grill</span> <a class="venue-logo" href="https://www.google.com/maps/dir/?api=1&amp;destination=2653%20Commercial%20St%20SE%2C%20Salem%2C%20OR%2097302" data-name="Corner Pocket Bar &amp; Grill" data-address="2653 Commercial St SE, Salem, OR 97302" aria-haspopup="dialog" aria-label="Show address for Corner Pocket Bar &amp; Grill" title="Show venue address"><img src="images/corner-pocket-venue.png" width="1983" height="793" alt="" loading="lazy"></a></li>
+    <li class="show-with-logo" data-reveal><strong>January 23rd</strong> <span>@ The Mac Club</span> <a class="venue-logo" href="https://www.google.com/maps/dir/?api=1&amp;destination=2223%20NE%20McDaniel%20Ln%2C%20McMinnville%2C%20OR%2097128" data-name="The Mac Club" data-address="2223 NE McDaniel Ln, McMinnville, OR 97128" aria-haspopup="dialog" aria-label="Show address for The Mac Club" title="Show venue address"><img src="images/mac-club-venue.png" width="168" height="154" alt="" loading="lazy"></a></li>
+    <li class="show-with-logo" data-reveal><strong>February 27th</strong> <span>@ Old World Deli</span> <a class="venue-logo" href="https://www.google.com/maps/dir/?api=1&amp;destination=341%20SW%202nd%20St%2C%20Corvallis%2C%20OR%2097333" data-name="Old World Deli" data-address="341 SW 2nd St, Corvallis, OR 97333" aria-haspopup="dialog" aria-label="Show address for Old World Deli" title="Show venue address"><img src="images/old-world-deli-venue.png" width="310" height="220" alt="" loading="lazy"></a></li>
+    <li class="show-with-logo" data-reveal><strong>March 13th</strong> <span>@ The Triangle</span> <a class="venue-logo" href="https://www.google.com/maps/dir/?api=1&amp;destination=3215%20Liberty%20Rd%20S%2C%20Salem%2C%20OR%2097302" data-name="The Triangle" data-address="3215 Liberty Rd S, Salem, OR 97302" aria-haspopup="dialog" aria-label="Show address for The Triangle" title="Show venue address"><img src="images/triangle-venue.png" width="170" height="180" alt="" loading="lazy"></a></li>
+    <li class="show-with-logo" data-reveal><strong>April 2nd</strong> <span>@ The Pink Elephant</span> <a class="venue-logo" href="https://www.google.com/maps/dir/?api=1&amp;destination=115%20Lancaster%20Dr%20SE%2C%20Salem%2C%20OR%2097317" data-name="The Pink Elephant" data-address="115 Lancaster Dr SE, Salem, OR 97317" aria-haspopup="dialog" aria-label="Show address for The Pink Elephant" title="Show venue address"><img src="images/pink-elephant-venue.png" width="168" height="163" alt="" loading="lazy"></a></li>
+    <li class="show-with-logo" data-reveal><strong>May 8th</strong> <span>@ The Mac Club</span> <a class="venue-logo" href="https://www.google.com/maps/dir/?api=1&amp;destination=2223%20NE%20McDaniel%20Ln%2C%20McMinnville%2C%20OR%2097128" data-name="The Mac Club" data-address="2223 NE McDaniel Ln, McMinnville, OR 97128" aria-haspopup="dialog" aria-label="Show address for The Mac Club" title="Show venue address"><img src="images/mac-club-venue.png" width="168" height="154" alt="" loading="lazy"></a></li>
+    <li class="show-with-logo" data-reveal><strong>June 12th</strong> <span>@ The Yard Food Park</span> <a class="venue-logo" href="https://www.google.com/maps/dir/?api=1&amp;destination=4106%20State%20St%2C%20Salem%2C%20OR%2097301" data-name="The Yard Food Park" data-address="4106 State St, Salem, OR 97301" aria-haspopup="dialog" aria-label="Show address for The Yard Food Park" title="Show venue address"><img src="images/yard-food-park-venue.png" width="168" height="142" alt="" loading="lazy"></a></li>
     <li data-reveal><strong>August TBD</strong> <span>@ Capital City Car Cruise In</span></li>
   </ul>
 </section>
@@ -552,4 +570,28 @@
 <script src="app.js?v=direct-booking"></script>
 <script src="montage.js"></script>
 <script src="scroll-motion.js"></script>
+<dialog id="venue-card" aria-labelledby="venue-name">
+  <form method="dialog"><button aria-label="Close address">×</button></form>
+  <h2 id="venue-name"></h2>
+  <address></address>
+  <a target="_blank" rel="noopener">Get directions ↗</a>
+</dialog>
+<script>
+(() => {
+  const card = document.querySelector('#venue-card');
+  if (!card.showModal) return;
+  document.querySelectorAll('#shows a.venue-logo').forEach(link => {
+    link.addEventListener('click', event => {
+      event.preventDefault();
+      card.querySelector('h2').textContent = link.dataset.name;
+      card.querySelector('address').textContent = link.dataset.address.replace(', ', '\n');
+      card.querySelector('a').href = link.href;
+      card.showModal();
+    });
+  });
+  card.addEventListener('click', event => {
+    if (event.target === card) card.close();
+  });
+})();
+</script>
 </body></html>
